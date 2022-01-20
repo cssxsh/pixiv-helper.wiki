@@ -1,6 +1,11 @@
 
 基于 Kotlin Pixiv库 [PixivClient](https://github.com/cssxsh/pixiv-client) ，通过清除ServerHostName 绕过SNI审查，免代理
 
+**使用前应该查阅的相关文档或项目**
+* Mirai 用户手册 [UserManual](https://github.com/mamoe/mirai/blob/dev/docs/UserManual.md)
+* 权限指令 [Permission Command](https://github.com/mamoe/mirai/blob/dev/mirai-console/docs/BuiltInCommands.md#permissioncommand)
+* 在聊天环境执行指令 [Chat Command](https://github.com/project-mirai/chat-command) 
+
 目前没有自动缓存清理，请使用 [#删除指令](#删除指令) 手动清理  
 R18图会按照Pixiv所给信息过滤  
 群聊模式使用默认账号，私聊模式Pixiv账号和QQ号关联，初次使用请先 `/pixiv` 指令登陆账号  
@@ -27,8 +32,3 @@ MCL安装指令 `./mcl --update-package xyz.cssxsh.mirai:mirai-hibernate-plugin 
 * Bot挂在服务器上，但是服务器IP被腾讯列为风险IP(腾讯通过IP确定 登录地区)
 * Bot被高频使用，(另外，`高频发图再高频撤销`属于不打自招，正常用户有这个手速吗？)
 * 发送大量违规链接，或者触发关键词
-
-**使用前应该查阅的相关文档或项目**
-* Mirai 用户手册 [UserManual](https://github.com/mamoe/mirai/blob/dev/docs/UserManual.md)
-* 权限指令 [Permission Command](https://github.com/mamoe/mirai/blob/dev/mirai-console/docs/BuiltInCommands.md#permissioncommand)
-* 在聊天环境执行指令 [Chat Command](https://github.com/project-mirai/chat-command) 
